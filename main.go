@@ -39,7 +39,7 @@ func maximum(data []int) int { // функция для вычисления м�
 		return data[0]
 	}
 
-	var maxVal int
+	maxVal := data[0]
 	for _, v := range data {
 		if v > maxVal {
 			maxVal = v
